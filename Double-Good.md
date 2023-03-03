@@ -29,8 +29,13 @@ https://dev-popup.doublegood.com/s/voa710m9
 <img width="569" alt="step6" src="https://user-images.githubusercontent.com/126149868/222737106-01aa6a4c-86fc-4e13-86be-03d47215e1e9.PNG">
 
 **NOTE**: Once you start entering the address, the list of suggestions with the real-existing addresses in the USA appears. You can select your street address, and then the **City***, **State***, and **Zip Code*** fields will be filled in automatically, and you can skip to the **step 10**. 
+
+
 If you cannot find your address in the list, you can add one. In this case, the **State*** field has to match the **Zip Code*** field. 
+
+
 The **Apartment / Suite / Unit field** is optional. 
+
 <img width="573" alt="Shipping address drop-down" src="https://user-images.githubusercontent.com/126149868/222738140-f9fa896f-9d2a-4a42-a4f1-562a2bdd2682.PNG">
 
 7.	In the **City*** field, enter your city name. 
@@ -47,8 +52,8 @@ The **Apartment / Suite / Unit field** is optional.
 10.	Select **Continue to Payment Method**. 
 <img width="576" alt="step10" src="https://user-images.githubusercontent.com/126149868/222739614-c482ad57-8943-4704-a251-7e84826c9ba0.PNG">
 
-**NOTE**: You can also select the This is a gift option. The Gift Message field will appear. 
-Pay attention the Gift Message field is required once you have selected it.
+**NOTE**: You can also select the **This is a gift option**. The Gift Message field will appear. 
+Pay attention the **Gift Message** field is required once you have selected it.
 
 ## 3.2. Payment Method
 1.	In the **Card Number*** and **Exp Date*** fields, enter your card number and its expiration date, respectively. 
@@ -62,7 +67,7 @@ Pay attention the Gift Message field is required once you have selected it.
 3.	 Select the billing address. 
 <img width="589" alt="step 11 - Copy - Copy" src="https://user-images.githubusercontent.com/126149868/222740929-64ff955c-c168-4382-9ded-20949ab0d4cd.PNG">
 
-**NOTE**: By default, the Same as shipping address option is chosen. If you need select the Use the different billing address option, and then fill in the form. 
+**NOTE**: By default, the Same as shipping address option is chosen. If you need select the **Use the different billing address option**, and then fill in the form. 
 <img width="534" alt="step 12" src="https://user-images.githubusercontent.com/126149868/222741232-e66137fd-67bf-41bb-9333-abca73036739.PNG">
 
 4.	Select **Place Order**. 
