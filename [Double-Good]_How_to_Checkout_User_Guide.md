@@ -52,7 +52,9 @@ The **Apartment / Suite / Unit field** is optional.
 10.	Select **Continue to Payment Method**. 
 <img width="576" alt="step10" src="https://user-images.githubusercontent.com/126149868/222739614-c482ad57-8943-4704-a251-7e84826c9ba0.PNG">
 
-**NOTE**: You can also select the **This is a gift option**. The Gift Message field will appear. 
+**NOTE**: You can also select the **This is a gift** option. The **Gift Message** field will appear. 
+
+
 Pay attention the **Gift Message** field is required once you have selected it.
 
 ## 3.2. Payment Method
@@ -67,7 +69,7 @@ Pay attention the **Gift Message** field is required once you have selected it.
 3.	 Select the billing address. 
 <img width="589" alt="step 11 - Copy - Copy" src="https://user-images.githubusercontent.com/126149868/222740929-64ff955c-c168-4382-9ded-20949ab0d4cd.PNG">
 
-**NOTE**: By default, the Same as shipping address option is chosen. If you need select the **Use the different billing address option**, and then fill in the form. 
+**NOTE**: By default, the **Same as shipping address** option is chosen. If you need select the **Use the different billing address option**, and then fill in the form. 
 <img width="534" alt="step 12" src="https://user-images.githubusercontent.com/126149868/222741232-e66137fd-67bf-41bb-9333-abca73036739.PNG">
 
 4.	Select **Place Order**. 
