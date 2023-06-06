@@ -75,6 +75,7 @@ Pay attention the **Gift Message** field is required once you have selected it.
 4.	Select **Place Order**. 
 <img width="576" alt="step10" src="https://user-images.githubusercontent.com/126149868/222741451-d2183eab-f39e-4e0f-9e81-bcf911b9f30d.PNG">
 
-**NOTE**: Before placing the order, you can look through the **Order Summary** found on the right-side of the page to make sure everything is correct. 
+**NOTE**: Before placing the order, you can look through the **Order Summary** found on the right-side of the page to make sure everything is correct.
+ 
 <img width="550" alt="order summary" src="https://user-images.githubusercontent.com/126149868/222741924-dc3c6a58-a145-4df5-860c-61a7dffc3e79.PNG">
 
